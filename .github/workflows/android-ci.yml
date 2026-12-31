@@ -1,0 +1,98 @@
+name: Android CI Build & Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build, Unit Test, Lint & APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 2. Configure JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: 3. Install Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: 4. Install required SDK packages
+        run: |
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager "platform-tools" "platforms;android-36" "build-tools;35.0.0"
+
+      - name: 5. Validate Gradle & Wrapper
+        run: |
+          chmod +x gradlew
+          ./gradlew --version
+          ./gradlew help --no-daemon
+
+      - name: 6. Compile Kotlin (Debug)
+        run: ./gradlew :app:compileDebugKotlin --no-daemon
+
+      - name: 7. Run unit tests
+        run: ./gradlew :app:testDebugUnitTest --no-daemon
+
+      - name: 8. Run Android Lint
+        run: ./gradlew :app:lintDebug --no-daemon
+
+      - name: 9. Build Debug APK
+        run: ./gradlew :app:assembleDebug --no-daemon
+
+      - name: 10. Upload APK & Test/Lint Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ultra-graphics-booster-pro-debug-apk
+          path: |
+            app/build/outputs/apk/debug/*.apk
+            app/build/reports/tests/testDebugUnitTest/**
+            app/build/reports/lint-results-debug.html
+            app/build/reports/lint-results-debug.txt
+            app/build/reports/lint-results-debug.xml
+          if-no-files-found: warn
+
+      - name: 11. Generate Build Report
+        if: always()
+        run: |
+          APK_PATH=$(ls app/build/outputs/apk/debug/*.apk 2>/dev/null | head -n 1 || true)
+          APK_SIZE=$(if [ -n "$APK_PATH" ]; then du -h "$APK_PATH" | cut -f1; else echo "N/A"; fi)
+          {
+            echo "# ULTRA GRAPHICS BOOSTER PRO — Build Report"
+            echo ""
+            echo "| Field | Value |"
+            echo "| --- | --- |"
+            echo "| Commit | \`${GITHUB_SHA}\` |"
+            echo "| Branch | \`${GITHUB_REF_NAME}\` |"
+            echo "| SDK Target | Android 16 (API 36) / minSdk 29 (Android 10) |"
+            echo "| Debug APK | \`${APK_PATH:-Missing}\` (${APK_SIZE}) |"
+            echo ""
+            echo "## Lint Summary"
+            if [ -f app/build/reports/lint-results-debug.txt ]; then
+              echo '```'
+              tail -n 30 app/build/reports/lint-results-debug.txt
+              echo '```'
+            else
+              echo "Lint report not generated."
+            fi
+          } | tee build-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload Build Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-report
+          path: build-report.md
+          if-no-files-found: warn

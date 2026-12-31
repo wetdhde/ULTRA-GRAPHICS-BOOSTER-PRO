@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer hexagon shield in neon cyan -->
+    <path
+        android:fillColor="#0D1322"
+        android:strokeColor="#00D4FF"
+        android:strokeWidth="3.5"
+        android:pathData="M54,18 L84,35 L84,73 L54,90 L24,73 L24,35 Z" />
+    <!-- Red neon inner accent arc -->
+    <path
+        android:strokeColor="#FF2A5F"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,64 A22,22 0 1,1 74,64" />
+    <!-- Gauge needle in cyan -->
+    <path
+        android:strokeColor="#00D4FF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M54,58 L69,41" />
+    <!-- Center hub -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Lower boost chevron bars -->
+    <path
+        android:strokeColor="#FF2A5F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M41,72 L54,79 L67,72" />
+</vector>

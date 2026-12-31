@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ULTRA GRAPHICS BOOSTER PRO</string>
+    <string name="app_short_name">UGB PRO</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_graphics">Graphics</string>
+    <string name="nav_gpu">GPU</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="reset">Reset</string>
+    <string name="apply">Apply Profile</string>
+    <string name="launch">Launch</string>
+    <string name="configure">Configure</string>
+    <string name="export_json">Export JSON</string>
+    <string name="import_json">Import JSON</string>
+    <string name="copy_report">Copy Report</string>
+    <string name="rescan">Rescan</string>
+    <string name="search_games">Search installed games…</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="close">Close</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="supported">Supported</string>
+    <string name="unsupported">Unsupported</string>
+    <string name="restricted_by_os">Restricted by OS</string>
+    <string name="unknown">Unknown</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Honesty Banner -->
+    <string name="honesty_badge">SAFE MODE • NO ROOT • NO FILE MODS</string>
+    <string name="honesty_banner_title">Real External Graphics Manager</string>
+    <string name="honesty_banner_body">Profiles store external recommendations and official Android Game Mode / thermal telemetry. Internal protected game files are never modified.</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_subtitle">Universal Android Graphics Configuration Manager</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_scan_games">Scan Games</string>
+    <string name="action_benchmark">Run Benchmark</string>
+    <string name="action_overlay_on">Start Overlay</string>
+    <string name="action_overlay_off">Stop Overlay</string>
+    <string name="action_gpu_report">GPU Report</string>
+    <string name="detected_games_summary">Detected Games</string>
+    <string name="saved_profiles_summary">Saved Profiles</string>
+    <string name="recent_session">Recent Session</string>
+    <string name="no_sessions_yet">No gaming sessions recorded yet. Launch a game or start monitoring.</string>
+    <string name="target_profile_match">Target Profile: Redmi Pad 2 Detected</string>
+    <string name="target_profile_other">Universal Compatibility Mode</string>
+
+    <!-- Installed Games -->
+    <string name="games_title">Installed Games</string>
+    <string name="filter_all">All</string>
+    <string name="filter_known">Popular Catalog</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="no_games_found">No installed games matched your filter. Tap Rescan to refresh via PackageManager.</string>
+    <string name="game_mode_label">Game Mode</string>
+    <string name="version_label">Version</string>
+    <string name="profile_active">Profile</string>
+    <string name="launch_with_timer">Game launched — session timer started</string>
+    <string name="launch_failed">Unable to open launch intent for this app</string>
+
+    <!-- Graphics Settings -->
+    <string name="graphics_title">Graphics Settings</string>
+    <string name="select_game_label">Target Game</string>
+    <string name="global_profile_label">Global Default Profile</string>
+    <string name="preset_label">Graphics Preset</string>
+    <string name="preset_low">LOW</string>
+    <string name="preset_medium">MEDIUM</string>
+    <string name="preset_high">HIGH</string>
+    <string name="preset_ultra">ULTRA</string>
+    <string name="preset_custom">CUSTOM</string>
+    <string name="resolution_rec">Resolution Recommendation</string>
+    <string name="render_scale">Render Scale</string>
+    <string name="target_fps">Frame-Rate Target</string>
+    <string name="texture_quality">Texture Quality</string>
+    <string name="shadow_quality">Shadow Quality</string>
+    <string name="anti_aliasing">Anti-Aliasing</string>
+    <string name="effects_quality">Effects Quality</string>
+    <string name="refresh_rate_info">Display Refresh Rate</string>
+    <string name="game_mode_pref">Android Game Mode Preference</string>
+    <string name="adpf_hint">ADPF Performance Hints (App/Benchmark)</string>
+    <string name="profile_notes">Notes / In-Game Checklist</string>
+    <string name="unsupported_warnings_title">Compatibility &amp; Unsupported Warnings</string>
+    <string name="external_note">Note: External profiles do NOT overwrite protected game configs. Apply matching options inside the game\'s official graphics menu.</string>
+    <string name="profile_saved">Graphics profile saved</string>
+    <string name="profile_reset">Reset to hardware-recommended defaults</string>
+    <string name="profile_duplicated">Profile duplicated</string>
+
+    <!-- Quality Levels -->
+    <string name="quality_off">Off</string>
+    <string name="quality_low">Low</string>
+    <string name="quality_medium">Medium</string>
+    <string name="quality_high">High</string>
+    <string name="quality_ultra">Ultra</string>
+
+    <!-- GPU Analyzer -->
+    <string name="gpu_title">Device GPU Analyzer</string>
+    <string name="gpu_vendor">GPU Manufacturer</string>
+    <string name="gpu_renderer">GPU Renderer</string>
+    <string name="opengl_version">OpenGL ES Version</string>
+    <string name="vulkan_status">Vulkan Support</string>
+    <string name="vulkan_level">Vulkan Feature Level</string>
+    <string name="glsl_version">GLSL Version</string>
+    <string name="cpu_info">CPU Processor</string>
+    <string name="cpu_cores">CPU Cores &amp; ABI</string>
+    <string name="cpu_freq">Max Clock Freq</string>
+    <string name="ram_status">Memory (RAM)</string>
+    <string name="display_resolution">Display Resolution</string>
+    <string name="display_refresh_rates">Supported Refresh Rates</string>
+    <string name="android_version">Android Version</string>
+    <string name="thermal_status">Thermal Status</string>
+    <string name="battery_temp">Battery Temperature</string>
+    <string name="game_mode_api">Game Mode API (API 31+)</string>
+    <string name="adpf_api">ADPF Hint API (API 31+)</string>
+    <string name="gpu_tier_label">Detected GPU Tier</string>
+    <string name="device_compat_title">Redmi Pad 2 Reference Comparison</string>
+
+    <!-- Performance Monitor -->
+    <string name="monitor_title">FPS &amp; Performance Monitor</string>
+    <string name="monitor_fps_note">App/Overlay UI frame pacing (Choreographer). Third-party game SurfaceFlinger FPS requires system privileges or ADB.</string>
+    <string name="live_fps">UI Frame Rate</string>
+    <string name="live_ram">RAM Usage</string>
+    <string name="live_cpu">CPU Load</string>
+    <string name="live_temp">Battery Temp</string>
+    <string name="live_thermal">Thermal State</string>
+    <string name="session_timer">Session Timer</string>
+    <string name="floating_overlay">Floating FPS Overlay</string>
+    <string name="overlay_permission_needed">Overlay permission required to draw the floating HUD over games.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="benchmark_title">Real Performance Benchmark</string>
+    <string name="benchmark_desc">Measures real multi-core CPU throughput and live Canvas/GPU frame pacing (avg FPS &amp; 1% low).</string>
+    <string name="benchmark_running">Running benchmark…</string>
+    <string name="benchmark_start">Run Benchmark</string>
+    <string name="thermal_warning_active">THERMAL WARNING: Device temperature is elevated. Lower render scale or frame-rate target.</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Custom Profiles</string>
+    <string name="create_profile">New Profile</string>
+    <string name="profile_name_label">Profile Name</string>
+    <string name="no_profiles_found">No custom profiles yet. Tap New Profile or save one in Graphics Settings.</string>
+    <string name="import_success">Imported profile successfully</string>
+    <string name="import_error">Invalid JSON profile file</string>
+    <string name="export_success">Profile JSON exported</string>
+    <string name="default_badge">DEFAULT</string>
+
+    <!-- History -->
+    <string name="history_title">Performance History</string>
+    <string name="tab_sessions">Sessions</string>
+    <string name="tab_benchmarks">Benchmarks</string>
+    <string name="clear_history">Clear All</string>
+    <string name="no_benchmarks_yet">No benchmarks recorded yet. Run one in FPS Monitor.</string>
+    <string name="total_sessions">Sessions</string>
+    <string name="total_playtime">Play Time</string>
+    <string name="peak_temp">Peak Temp</string>
+    <string name="best_score">Best Score</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Application Settings</string>
+    <string name="language_label">Language / اللغة</string>
+    <string name="language_en">English</string>
+    <string name="language_ar">العربية (RTL)</string>
+    <string name="overlay_section">Floating Overlay HUD</string>
+    <string name="overlay_opacity">Overlay Opacity</string>
+    <string name="show_fps">Show Frame Rate (FPS)</string>
+    <string name="show_ram">Show RAM Usage</string>
+    <string name="show_temp">Show Battery Temperature</string>
+    <string name="show_timer">Show Session Timer</string>
+    <string name="thermal_section">Thermal Safety Alerts</string>
+    <string name="thermal_warnings_toggle">Enable Thermal Warnings</string>
+    <string name="thermal_threshold">Warning Threshold (°C)</string>
+    <string name="auto_timer_toggle">Auto-start Timer on Game Launch</string>
+    <string name="system_shortcuts">Safe System Shortcuts</string>
+    <string name="open_display_settings">Display &amp; Refresh Rate Settings</string>
+    <string name="open_dev_options">Developer Options</string>
+    <string name="open_overlay_settings">Overlay Permission Settings</string>
+    <string name="about_section">About &amp; Safety Policy</string>
+    <string name="safety_policy_body">ULTRA GRAPHICS BOOSTER PRO uses only official public Android APIs (PackageManager, EGL/OpenGL ES, Vulkan feature flags, ActivityManager, PowerManager Thermal API, BatteryManager, GameManager, PerformanceHintManager, Storage Access Framework, and user-approved overlay permission).\n\nIt never claims GPU overclocking, fake RAM cleaning, fake FPS boosting, root access, anti-cheat bypass, or modification of protected game files.</string>
+    <string name="notification_channel_name">Gaming Overlay Monitor</string>
+    <string name="notification_channel_desc">Shows status while the user-enabled floating FPS overlay HUD is active.</string>
+    <string name="notification_overlay_title">ULTRA GRAPHICS HUD Active</string>
+    <string name="notification_overlay_text">Monitoring live UI frame pacing, RAM, and temperature.</string>
+    <string name="notification_stop">Stop HUD</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#05060A</color>
+    <color name="neon_cyan">#00D4FF</color>
+    <color name="neon_red">#FF2A5F</color>
+    <color name="ic_launcher_background">#070A12</color>
+</resources>

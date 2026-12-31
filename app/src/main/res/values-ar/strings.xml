@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ULTRA GRAPHICS BOOSTER PRO</string>
+    <string name="app_short_name">UGB PRO</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_games">الألعاب</string>
+    <string name="nav_graphics">الرسوميات</string>
+    <string name="nav_gpu">المعالج</string>
+    <string name="nav_monitor">المراقبة</string>
+    <string name="nav_profiles">الملفات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="duplicate">نسخ</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="apply">تطبيق الملف</string>
+    <string name="launch">تشغيل</string>
+    <string name="configure">إعداد</string>
+    <string name="export_json">تصدير JSON</string>
+    <string name="import_json">استيراد JSON</string>
+    <string name="copy_report">نسخ التقرير</string>
+    <string name="rescan">إعادة الفحص</string>
+    <string name="search_games">ابحث في الألعاب المثبتة…</string>
+    <string name="start">بدء</string>
+    <string name="stop">إيقاف</string>
+    <string name="close">إغلاق</string>
+    <string name="enabled">مفعّل</string>
+    <string name="disabled">معطّل</string>
+    <string name="supported">مدعوم</string>
+    <string name="unsupported">غير مدعوم</string>
+    <string name="restricted_by_os">مقيّد من النظام</string>
+    <string name="unknown">غير معروف</string>
+    <string name="copied_to_clipboard">تم النسخ إلى الحافظة</string>
+
+    <!-- Honesty Banner -->
+    <string name="honesty_badge">وضع آمن • بدون روت • بدون تعديل ملفات</string>
+    <string name="honesty_banner_title">مدير إعدادات رسوميات خارجي حقيقي</string>
+    <string name="honesty_banner_body">تحفظ الملفات توصيات الإعدادات الخارجية وتعرض بيانات وضع الألعاب والحرارة الرسمية من أندرويد. لا يتم تعديل ملفات الألعاب المحمية أبداً.</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_subtitle">مدير إعدادات الرسوميات الشامل لألعاب أندرويد</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="action_scan_games">فحص الألعاب</string>
+    <string name="action_benchmark">اختبار الأداء</string>
+    <string name="action_overlay_on">تشغيل العداد</string>
+    <string name="action_overlay_off">إيقاف العداد</string>
+    <string name="action_gpu_report">تقرير المعالج</string>
+    <string name="detected_games_summary">الألعاب المكتشفة</string>
+    <string name="saved_profiles_summary">الملفات المحفوظة</string>
+    <string name="recent_session">آخر جلسة لعب</string>
+    <string name="no_sessions_yet">لا توجد جلسات مسجلة بعد. شغّل لعبة أو ابدأ المراقبة.</string>
+    <string name="target_profile_match">تم اكتشاف الجهاز المرجعي: Redmi Pad 2</string>
+    <string name="target_profile_other">وضع التوافق الشامل</string>
+
+    <!-- Installed Games -->
+    <string name="games_title">الألعاب المثبتة</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_known">الألعاب الشهيرة</string>
+    <string name="filter_favorites">المفضلة</string>
+    <string name="no_games_found">لا توجد ألعاب مطابقة للبحث. اضغط إعادة الفحص للتحديث عبر PackageManager.</string>
+    <string name="game_mode_label">وضع الألعاب</string>
+    <string name="version_label">الإصدار</string>
+    <string name="profile_active">الملف</string>
+    <string name="launch_with_timer">تم تشغيل اللعبة — بدأ مؤقت الجلسة</string>
+    <string name="launch_failed">تعذّر فتح واجهة تشغيل هذا التطبيق</string>
+
+    <!-- Graphics Settings -->
+    <string name="graphics_title">إعدادات الرسوميات</string>
+    <string name="select_game_label">اللعبة المستهدفة</string>
+    <string name="global_profile_label">الملف الافتراضي العام</string>
+    <string name="preset_label">نمط الرسوميات</string>
+    <string name="preset_low">منخفض</string>
+    <string name="preset_medium">متوسط</string>
+    <string name="preset_high">عالي</string>
+    <string name="preset_ultra">فائق</string>
+    <string name="preset_custom">مخصص</string>
+    <string name="resolution_rec">الدقة الموصى بها</string>
+    <string name="render_scale">مقياس التصيير</string>
+    <string name="target_fps">معدل الإطارات المستهدف</string>
+    <string name="texture_quality">جودة الخامات</string>
+    <string name="shadow_quality">جودة الظلال</string>
+    <string name="anti_aliasing">تنعيم الحواف</string>
+    <string name="effects_quality">جودة المؤثرات</string>
+    <string name="refresh_rate_info">معدل تحديث الشاشة</string>
+    <string name="game_mode_pref">تفضيل وضع ألعاب أندرويد</string>
+    <string name="adpf_hint">تلميحات أداء ADPF (للتطبيق والاختبار)</string>
+    <string name="profile_notes">ملاحظات / قائمة التحقق داخل اللعبة</string>
+    <string name="unsupported_warnings_title">تحذيرات التوافق والإعدادات غير المدعومة</string>
+    <string name="external_note">ملاحظة: الملفات الخارجية لا تعدّل ملفات اللعبة المحمية. طبّق الخيارات المطابقة داخل قائمة الرسوميات الرسمية للعبة.</string>
+    <string name="profile_saved">تم حفظ ملف الرسوميات</string>
+    <string name="profile_reset">تمت إعادة الضبط للإعدادات الموصى بها للجهاز</string>
+    <string name="profile_duplicated">تم نسخ الملف</string>
+
+    <!-- Quality Levels -->
+    <string name="quality_off">إيقاف</string>
+    <string name="quality_low">منخفض</string>
+    <string name="quality_medium">متوسط</string>
+    <string name="quality_high">عالي</string>
+    <string name="quality_ultra">فائق</string>
+
+    <!-- GPU Analyzer -->
+    <string name="gpu_title">محلل معالج الرسوميات والجهاز</string>
+    <string name="gpu_vendor">الشركة المصنعة لـ GPU</string>
+    <string name="gpu_renderer">محرك التصيير (Renderer)</string>
+    <string name="opengl_version">إصدار OpenGL ES</string>
+    <string name="vulkan_status">دعم Vulkan</string>
+    <string name="vulkan_level">مستوى ميزات Vulkan</string>
+    <string name="glsl_version">إصدار GLSL</string>
+    <string name="cpu_info">المعالج (CPU)</string>
+    <string name="cpu_cores">الأنوية والمعمارية</string>
+    <string name="cpu_freq">أقصى تردد</string>
+    <string name="ram_status">الذاكرة العشوائية (RAM)</string>
+    <string name="display_resolution">دقة الشاشة</string>
+    <string name="display_refresh_rates">معدلات التحديث المدعومة</string>
+    <string name="android_version">إصدار أندرويد</string>
+    <string name="thermal_status">الحالة الحرارية</string>
+    <string name="battery_temp">حرارة البطارية</string>
+    <string name="game_mode_api">واجهة وضع الألعاب (API 31+)</string>
+    <string name="adpf_api">واجهة ADPF (API 31+)</string>
+    <string name="gpu_tier_label">فئة معالج الرسوميات</string>
+    <string name="device_compat_title">مقارنة مع الجهاز المرجعي Redmi Pad 2</string>
+
+    <!-- Performance Monitor -->
+    <string name="monitor_title">مراقب الإطارات والأداء</string>
+    <string name="monitor_fps_note">معدل إطارات واجهة التطبيق/العداد عبر Choreographer. قراءة FPS الداخلي لألعاب الطرف الثالث تتطلب صلاحيات نظام أو ADB.</string>
+    <string name="live_fps">معدل إطارات الواجهة</string>
+    <string name="live_ram">استخدام الذاكرة</string>
+    <string name="live_cpu">حمل المعالج</string>
+    <string name="live_temp">حرارة البطارية</string>
+    <string name="live_thermal">الحالة الحرارية</string>
+    <string name="session_timer">مؤقت الجلسة</string>
+    <string name="floating_overlay">العداد العائم للإطارات</string>
+    <string name="overlay_permission_needed">مطلوب إذن العرض فوق التطبيقات لتشغيل العداد العائم فوق الألعاب.</string>
+    <string name="grant_permission">منح الإذن</string>
+    <string name="benchmark_title">اختبار أداء حقيقي</string>
+    <string name="benchmark_desc">يقيس أداء المعالج متعدد الأنوية وتوقيت إطارات الواجهة والرسوميات (متوسط FPS وأقل 1%).</string>
+    <string name="benchmark_running">جاري تشغيل الاختبار…</string>
+    <string name="benchmark_start">تشغيل الاختبار</string>
+    <string name="thermal_warning_active">تحذير حراري: درجة حرارة الجهاز مرتفعة. يُنصح بخفض مقياس التصيير أو معدل الإطارات.</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">الملفات المخصصة</string>
+    <string name="create_profile">ملف جديد</string>
+    <string name="profile_name_label">اسم الملف</string>
+    <string name="no_profiles_found">لا توجد ملفات مخصصة بعد. اضغط ملف جديد أو احفظ إعداداً من قسم الرسوميات.</string>
+    <string name="import_success">تم استيراد الملف بنجاح</string>
+    <string name="import_error">ملف JSON غير صالح</string>
+    <string name="export_success">تم تصدير ملف JSON</string>
+    <string name="default_badge">افتراضي</string>
+
+    <!-- History -->
+    <string name="history_title">سجل الأداء</string>
+    <string name="tab_sessions">الجلسات</string>
+    <string name="tab_benchmarks">الاختبارات</string>
+    <string name="clear_history">مسح الكل</string>
+    <string name="no_benchmarks_yet">لا توجد اختبارات مسجلة بعد. شغّل اختباراً من قسم المراقبة.</string>
+    <string name="total_sessions">الجلسات</string>
+    <string name="total_playtime">وقت اللعب</string>
+    <string name="peak_temp">أعلى حرارة</string>
+    <string name="best_score">أفضل نتيجة</string>
+
+    <!-- Settings -->
+    <string name="settings_title">إعدادات التطبيق</string>
+    <string name="language_label">اللغة / Language</string>
+    <string name="language_en">English</string>
+    <string name="language_ar">العربية (RTL)</string>
+    <string name="overlay_section">شاشة العداد العائم</string>
+    <string name="overlay_opacity">شفافية العداد</string>
+    <string name="show_fps">إظهار معدل الإطارات (FPS)</string>
+    <string name="show_ram">إظهار استخدام الذاكرة</string>
+    <string name="show_temp">إظهار حرارة البطارية</string>
+    <string name="show_timer">إظهار مؤقت الجلسة</string>
+    <string name="thermal_section">تنبيهات الحرارة والأمان</string>
+    <string name="thermal_warnings_toggle">تفعيل تحذيرات الحرارة</string>
+    <string name="thermal_threshold">حد التحذير (°C)</string>
+    <string name="auto_timer_toggle">تشغيل المؤقت تلقائياً عند فتح لعبة</string>
+    <string name="system_shortcuts">اختصارات النظام الآمنة</string>
+    <string name="open_display_settings">إعدادات الشاشة ومعدل التحديث</string>
+    <string name="open_dev_options">خيارات المطور</string>
+    <string name="open_overlay_settings">إعدادات إذن العرض فوق التطبيقات</string>
+    <string name="about_section">حول التطبيق وسياسة الأمان</string>
+    <string name="safety_policy_body">يستخدم ULTRA GRAPHICS BOOSTER PRO واجهات برمجة أندرويد الرسمية فقط (PackageManager، OpenGL ES، معلومات Vulkan، ActivityManager، PowerManager Thermal API، BatteryManager، GameManager، PerformanceHintManager، إطار الوصول للتخزين SAF، وإذن العرض العائم بموافقة المستخدم).\n\nلا يدّعي التطبيق كسر سرعة GPU أو تنظيف RAM الوهمي أو رفع FPS المزيف أو الحاجة لصلاحيات روت أو تجاوز الحماية أو تعديل ملفات الألعاب المحمية.</string>
+    <string name="notification_channel_name">مراقب عداد الألعاب</string>
+    <string name="notification_channel_desc">يعرض الحالة أثناء تشغيل العداد العائم بموافقة المستخدم.</string>
+    <string name="notification_overlay_title">عداد ULTRA GRAPHICS نشط</string>
+    <string name="notification_overlay_text">مراقبة حية لمعدل إطارات الواجهة والذاكرة والحرارة.</string>
+    <string name="notification_stop">إيقاف العداد</string>
+</resources>
