@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-and-test:
@@ -111,3 +111,18 @@ jobs:
           name: build-report
           path: build-report.md
           if-no-files-found: warn
+
+      - name: 12. Publish Direct APK Download (GitHub Release)
+        if: success() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk ULTRA-GRAPHICS-BOOSTER-PRO-v1.0.0-debug.apk
+          if gh release view v1.0.0-debug > /dev/null 2>&1; then
+            gh release upload v1.0.0-debug ULTRA-GRAPHICS-BOOSTER-PRO-v1.0.0-debug.apk --clobber
+          else
+            gh release create v1.0.0-debug ULTRA-GRAPHICS-BOOSTER-PRO-v1.0.0-debug.apk \
+              --title "ULTRA GRAPHICS BOOSTER PRO v1.0.0 (Debug APK)" \
+              --notes "Direct installable Debug APK built by GitHub Actions (Android 10-16 / API 29-36, ARM64)." \
+              --latest
+          fi
